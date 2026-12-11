@@ -9,4 +9,4 @@ wheels/
 # Virtual environments
 .venv
 
-todo_mcp_server/src/todo_mcp_server/service_layer/json/todos.json
+src/todo_mcp_server/service_layer/json/todos.json
