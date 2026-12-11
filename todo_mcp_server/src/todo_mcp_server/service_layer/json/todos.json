@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "todo_items": [
+    {
+      "todo_id": "6a7c0e9b-6397-4d94-a4a1-06d58970105e",
+      "name": "Manually Test Todo MCP",
+      "details": "Use Claude Desktop to test the todo MCP server",
+      "status": "completed",
+      "due_date": "2026-12-15",
+      "completion_date": "2026-12-10"
+    },
+    {
+      "todo_id": "96b3f769-ec3a-445c-99dc-e35f5439d095",
+      "name": "Install Ring Cameras",
+      "details": "Install ring cameras before leaving for San Francisco",
+      "status": "not_started",
+      "due_date": "2026-12-15",
+      "completion_date": null
+    },
+    {
+      "todo_id": "7d79f664-0dcc-4718-83f4-955397e8f992",
+      "name": "Buy new briefs",
+      "details": "Buy new briefs for San Franciso trip",
+      "status": "not_started",
+      "due_date": "2026-12-16",
+      "completion_date": null
+    },
+    {
+      "todo_id": "ee4c9bc0-12a3-4668-a5e2-4f87a319fe5d",
+      "name": "Initial Code Commit",
+      "details": "Commit the todo MCP server code to git",
+      "status": "ongoing",
+      "due_date": "2026-12-10",
+      "completion_date": null
+    }
+  ]
+}
